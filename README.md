@@ -4,6 +4,16 @@
 
 当前版本：**1.1.5** · Windows 10/11 x64 · Electron + TypeScript + React
 
+## 下载安装
+
+前往 [Releases 下载 Windows 可执行文件](https://github.com/wutao667/inkstone-markdown/releases/latest)。
+
+- **安装版 Setup.exe**：日常使用推荐，安装后直接运行。
+- **ZIP 快启版**：不安装，完整解压后运行其中的 `Inkstone Markdown.exe`，请保留同目录的其他文件。
+- **单文件 Portable.exe**：双击运行，适合临时分享；每次启动解包运行时，速度稍慢。
+
+下载后无需安装 Node.js 或 Python。发布页附有 SHA256 校验清单。
+
 ## 软件截图
 
 实际运行界面：左侧为可调整宽度的目录，中间预览，右侧编辑源码。
