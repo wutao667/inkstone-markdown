@@ -1,0 +1,90 @@
+{
+  "name": "inkstone-markdown",
+  "version": "1.1.5",
+  "private": true,
+  "description": "Windows Markdown 阅读与编辑工具",
+  "author": "Inkstone",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "start": "electron .",
+    "test": "node --test tests/*.test.cjs",
+    "dist": "npm run build && node scripts/package.cjs",
+    "pack": "npm run build && node scripts/package.cjs --dir",
+    "test:desktop": "node tests/smoke.cjs"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.7",
+    "@types/markdown-it": "^14.1.2",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "^42.0.0",
+    "electron-builder": "^26.0.12",
+    "playwright": "^1.62.1",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "@codemirror/commands": "^6.8.1",
+    "@codemirror/lang-markdown": "^6.3.3",
+    "@codemirror/language": "^6.11.0",
+    "@codemirror/search": "^6.5.10",
+    "@codemirror/state": "^6.5.2",
+    "@codemirror/view": "^6.36.5",
+    "@lezer/highlight": "^1.2.1",
+    "dompurify": "^3.2.6",
+    "highlight.js": "^11.11.1",
+    "katex": "^0.19.0",
+    "markdown-it": "^14.1.0",
+    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-task-lists": "^2.1.1",
+    "mermaid": "^12.2.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "build": {
+    "appId": "local.inkstone.markdown",
+    "productName": "Inkstone Markdown",
+    "asar": true,
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable",
+        "zip"
+      ],
+      "artifactName": "Inkstone-Markdown-${version}-${arch}.${ext}",
+      "icon": "electron/app.ico",
+      "signExecutable": false,
+      "electronLanguages": [
+        "zh-CN",
+        "en-US"
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "include": "installer/associations.nsh",
+      "createDesktopShortcut": true,
+      "deleteAppDataOnUninstall": false,
+      "artifactName": "Inkstone-Markdown-${version}-${arch}-Setup.${ext}"
+    },
+    "portable": {
+      "artifactName": "Inkstone-Markdown-${version}-${arch}-Portable.exe"
+    },
+    "extraFiles": [
+      {
+        "from": "quick-start.txt",
+        "to": "使用说明.txt"
+      }
+    ]
+  }
+}
