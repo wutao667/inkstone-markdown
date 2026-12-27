@@ -2,7 +2,7 @@
 
 一个运行在 Windows 上的本地 Markdown 阅读与编辑工具。支持双击打开 Markdown、阅读与分屏编辑、实时预览、同步滚动和打印，核心功能无需联网。
 
-当前版本：**1.1.5** · Windows 10/11 x64 · Electron + TypeScript + React
+当前版本：**1.1.6** · Windows 10/11 x64 · Electron + TypeScript + React
 
 ## 下载安装
 
@@ -69,9 +69,9 @@ npm run dist
 
 | 形式 | 文件示例 | 用法 |
 | --- | --- | --- |
-| 安装版 | `Inkstone-Markdown-1.1.5-x64-Setup.exe` | 日常使用推荐，安装后直接运行，提供开始菜单和卸载入口 |
-| ZIP 快启版 | `Inkstone-Markdown-1.1.5-x64.zip` | 完整解压一次后运行 `Inkstone Markdown.exe`，保留同目录 DLL 和 resources |
-| 单文件便携版 | `Inkstone-Markdown-1.1.5-x64-Portable.exe` | 便于单文件分享，每次启动会解包运行时，因此较慢 |
+| 安装版 | `Inkstone-Markdown-1.1.6-x64-Setup.exe` | 日常使用推荐，安装后直接运行，提供开始菜单和卸载入口 |
+| ZIP 快启版 | `Inkstone-Markdown-1.1.6-x64.zip` | 完整解压一次后运行 `Inkstone Markdown.exe`，保留同目录 DLL 和 resources |
+| 单文件便携版 | `Inkstone-Markdown-1.1.6-x64-Portable.exe` | 便于单文件分享，每次启动会解包运行时，因此较慢 |
 
 此仓库提交源码与截图，不包含依赖、构建目录或历史安装包。程序目前未签名，Windows 可能显示未知发布者提示。
 
